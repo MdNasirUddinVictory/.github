@@ -1,6 +1,12 @@
 <h1 align="center">Hi 👋, I'm Md Nasir Uddin</h1>
 <h3 align="center">🚀 Oracle APEX Developer | Database Programmer | Problem Solver</h3>
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?color=00F7FF&center=true&vCenter=true&lines=Oracle+APEX+Developer;Database+Programmer;Building+Secure+Applications" />
+</p>
 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=MdNasirUddinVictory&label=Profile%20Views&color=0e75b6&style=flat" />
+</p>
 <p align="center">
   <a href="https://www.linkedin.com/in/md-nasir-uddin-victory">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin" />
