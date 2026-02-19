@@ -1,16 +1,68 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Md Nasir Uddin</h1>
+<h3 align="center">🚀 Oracle APEX Developer | Database Programmer | Problem Solver</h3>
 
-<!--
-**MdNasirUddinVictory/.github** is a ✨ _special_ ✨ repository because its `profile/README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <a href="https://www.linkedin.com/in/md-nasir-uddin-victory">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin" />
+  </a>
+  <a href="mailto:mdnasiruddin590@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-red?logo=gmail" />
+  </a>
+</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 👨‍💻 About Me
+- 🔭 Currently working as an **Oracle APEX Developer**
+- 💡 Strong knowledge in **SQL & PL/SQL**
+- 🌐 Skilled in **RESTful API Integration**
+- 🛠 Experience with **Azure DevOps & GitHub**
+- 📍 Based in **Bangladesh**
+- 🎯 Goal: Building scalable & secure enterprise applications
+
+---
+
+### 🛠️ Tech Stack
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=html,css,js,git,github" />
+</p>
+
+- **Database:** Oracle SQL, PL/SQL  
+- **Development Tool:** Oracle APEX, Toad  
+- **DevOps:** Azure DevOps  
+
+---
+
+### 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=MdNasirUddinVictory&show_icons=true&theme=tokyonight" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=MdNasirUddinVictory&theme=tokyonight" />
+</p>
+
+---
+
+### 📈 Contribution Graph
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=MdNasirUddinVictory&theme=tokyo-night" />
+</p>
+
+---
+
+### 📂 Featured Projects
+- 🔹 Employee Management System (Oracle APEX)  
+- 🔹 REST API Integration Project  
+- 🔹 Database Performance Optimization  
+
+---
+
+### 🤝 Let's Connect
+
+- 💼 LinkedIn: https://www.linkedin.com/in/md-nasir-uddin-victory  
+- 📧 Email: mdnasiruddin590@gmail.com  
+
+---
+
+⭐️ *Always learning. Always building. Always improving.*
